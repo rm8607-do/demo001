@@ -1,5 +1,6 @@
 public class oopsbanneruc4{
-	public static void main(String[] args{String[] banner = {
+	public static void main(String[] args){
+		String[] banner = {
             "  ***    ***    ****    **** ",
             " *   *  *   *   *   *   *    ",
             " *   *  *   *   ****    **** ",
